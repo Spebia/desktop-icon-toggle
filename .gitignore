@@ -1,0 +1,8 @@
+# 运行 / 测试产生的临时文件
+*.log
+*.err
+_tmp_*
+
+# 系统文件
+Thumbs.db
+desktop.ini
